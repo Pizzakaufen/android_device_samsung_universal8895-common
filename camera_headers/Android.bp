@@ -1,0 +1,7 @@
+// Android 17 no longer ships the historical camera_headers module.
+// The universal8895 CameraWrapper still includes <camera/CameraParameters.h>.
+cc_library_headers {
+    name: "camera_headers",
+    vendor_available: true,
+    export_include_dirs: ["include"],
+}

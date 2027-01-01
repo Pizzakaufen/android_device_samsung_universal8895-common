@@ -1,0 +1,20 @@
+[
+  {
+    "repository": "Pizzakaufen/android_vendor_samsung_universal8895-common",
+    "target_path": "vendor/samsung/universal8895-common",
+    "remote": "github-non-los",
+    "branch": "cnb"
+  },
+  {
+    "repository": "Pizzakaufen/android_kernel_samsung_universal8895",
+    "target_path": "kernel/samsung/universal8895",
+    "remote": "github-non-los",
+    "branch": "cnb"
+  },
+  {
+    "repository": "LineageOS/android_device_samsung_slsi_sepolicy",
+    "target_path": "device/samsung_slsi/sepolicy",
+    "remote": "github-non-los",
+    "branch": "lineage-24.0"
+  }
+]
